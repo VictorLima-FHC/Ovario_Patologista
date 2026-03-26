@@ -11,3 +11,5 @@ env/
 *.log
 *.csv
 *.xlsx
+.DS_Store
+**/.DS_Store
