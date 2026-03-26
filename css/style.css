@@ -296,8 +296,13 @@ sup {
   }
 
   .card.light {
-    background: #E6E3EF;
+    background: #5e4b9d36;
   }
+
+    .card.light2 {
+    background: #5e4b9d13;
+  }
+
 
   .card.highlight {
     background: #B9B0D3;
@@ -635,7 +640,7 @@ sup {
     }
 
     p {
-      font-size: 16px;
+      font-size: 15px;
       color: #575757;
       line-height: 1.2;
       margin-bottom: 18px;
